@@ -1,0 +1,16 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+shard.lock
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
